@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>屄xxxxxx_品牌官方站_生活方式与产品资讯</title>
+  <meta name="description" content="屄xxxxxx品牌官方网站，介绍品牌理念、产品系列、生活方式资讯与用户故事，提供清晰的产品选购指引与品牌服务信息。">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "屄xxxxxx",
+    "url": "https://example.com",
+    "description": "屄xxxxxx品牌官方网站，专注生活方式与产品资讯。",
+    "foundingDate": "2018",
+    "sameAs": []
+  }
+  </script>
+  <style>
+    :root{
+      --brand:#2f5d62;
+      --brand-2:#5e8b8e;
+      --accent:#e0a458;
+      --ink:#1e2a2b;
+      --muted:#5c6b6c;
+      --bg:#f4f7f6;
+      --card:#ffffff;
+      --line:#d8e2e0;
+      --shadow:0 8px 24px rgba(30,42,43,.08);
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+      color:var(--ink);
+      background:var(--bg);
+      line-height:1.8;
+      font-size:16px;
+    }
+    img{max-width:100%;height:auto;display:block}
+    a{color:var(--brand);text-decoration:none}
+    a:hover,a:focus-visible{color:var(--accent);outline:none}
+    .wrap{width:92%;max-width:1180px;margin:0 auto}
+    header.site{
+      position:sticky;top:0;z-index:50;
+      background:rgba(244,247,246,.95);
+      backdrop-filter:blur(8px);
+      border-bottom:1px solid var(--line);
+    }
+    .nav{
+      display:flex;align-items:center;justify-content:space-between;
+      padding:.7rem 0;gap:1rem;
+    }
+    .logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand)}
+    .logo span{color:var(--accent)}
+    nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0}
+    nav a{font-size:.92rem;font-weight:600;color:var(--ink);padding:.3rem .1rem;border-bottom:2px solid transparent}
+    nav a:hover,nav a:focus-visible{color:var(--brand);border-color:var(--accent)}
+    .nav-toggle{
+      display:none;background:var(--brand);color:#fff;border:0;border-radius:8px;
+      padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+    }
+    .hero{
+      background:linear-gradient(135deg,#2f5d62 0%,#3f7276 60%,#5e8b8e 100%);
+      color:#eef4f3;padding:4.5rem 0 3.5rem;
+    }
+    .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+    .hero h1{font-size:2.1rem;line-height:1.4;margin:0 0 1rem;letter-spacing:.5px}
+    .hero p{color:#d6e5e3;margin:0 0 1.6rem;font-size:1rem}
+    .btn{
+      display:inline-block;background:var(--accent);color:#241d12;font-weight:700;
+      padding:.7rem 1.5rem;border-radius:999px;border:0;cursor:pointer;font-size:.95rem;
+      transition:transform .2s ease,box-shadow .2s ease;
+    }
+    .btn:hover,.btn:focus-visible{transform:translateY(-2px);box-shadow:0 8px 18px rgba(224,164,88,.35);color:#241d12}
+    .btn.ghost{background:transparent;color:#eef4f3;border:1px solid #b9d0cd;margin-left:.6rem}
+    .btn.ghost:hover{color:#fff}
+    .hero figure{margin:0}
+    .hero figure img{border-radius:var(--radius);box-shadow:0 18px 40px rgba(0,0,0,.25)}
+    .hero figcaption{font-size:.78rem;color:#c3d6d3;margin-top:.6rem;text-align:right}
+    section{padding:3.2rem 0}
+    .sec-head{margin-bottom:1.8rem}
+    .sec-head h2{font-size:1.55rem;margin:0 0 .5rem;color:var(--brand)}
+    .sec-head p{margin:0;color:var(--muted);max-width:760px}
+    .grid{display:grid;gap:1.4rem}
+    .g3{grid-template-columns:repeat(3,1fr)}
+    .g2{grid-template-columns:repeat(2,1fr)}
+    .card{
+      background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+      padding:1.4rem;box-shadow:var(--shadow);
+      transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+    }
+    .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 32px rgba(30,42,43,.13);border-color:var(--brand-2)}
+    .card h3{margin:.9rem 0 .5rem;font-size:1.08rem;color:var(--ink)}
+    .card p{margin:0;color:var(--muted);font-size:.94rem}
+    .tag{
+      display:inline-block;background:#e3edec;color:var(--brand);
+      font-size:.75rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;margin-bottom:.4rem;
+    }
+    .card img{border-radius:10px;margin-bottom:.9rem}
+    .stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+    .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+    .stat strong{display:block;font-size:1.5rem;color:var(--brand)}
+    .stat span{font-size:.82rem;color:var(--muted)}
+    .toolbar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+    .filter-btn{
+      background:#fff;border:1px solid var(--line);color:var(--ink);border-radius:999px;
+      padding:.4rem 1rem;font-size:.85rem;cursor:pointer;transition:all .2s ease;
+    }
+    .filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+    .filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+    .filter-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+    .story{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+    .story img{border-radius:var(--radius);box-shadow:var(--shadow)}
+    .story h2{color:var(--brand);font-size:1.5rem;margin:0 0 1rem}
+    .story p{color:var(--muted);margin:0 0 1rem}
+    .timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+    .timeline li{position:relative;padding:.1rem 0 1.4rem 1.4rem}
+    .timeline li::before{
+      content:"";position:absolute;left:-9px;top:.55rem;width:14px;height:14px;
+      background:var(--accent);border-radius:50%;border:3px solid var(--bg);
+    }
+    .timeline strong{color:var(--brand);display:block;font-size:.95rem}
+    .timeline span{color:var(--muted);font-size:.9rem}
+    .faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+    .faq-q{
+      width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+      font-size:.97rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+    }
+    .faq-q:hover{color:var(--brand)}
+    .faq-q .ind{color:var(--accent);font-weight:800;transition:transform .25s ease}
+    .faq-item.open .ind{transform:rotate(45deg)}
+    .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.92rem}
+    .faq-a div{padding:0 1.2rem 1rem}
+    .faq-item.open .faq-a{max-height:300px}
+    .actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+    .act{
+      display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+      border-radius:999px;padding:.45rem 1rem;font-size:.86rem;cursor:pointer;color:var(--ink);
+      transition:all .2s ease;
+    }
+    .act:hover{border-color:var(--brand-2);color:var(--brand)}
+    .act.on{background:#fdeedd;border-color:var(--accent);color:#8a5a12}
+    .act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+    .cta{
+      background:linear-gradient(120deg,#2f5d62,#5e8b8e);color:#eef4f3;
+      border-radius:20px;padding:2.6rem 1.8rem;text-align:center;
+    }
+    .cta h2{margin:0 0 .8rem;font-size:1.5rem;color:#fff}
+    .cta p{margin:0 auto 1.4rem;max-width:640px;color:#d6e5e3}
+    footer.site{background:#20302f;color:#c7d5d3;padding:2.6rem 0 1.4rem;margin-top:2rem}
+    .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+    footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+    footer p,footer li{font-size:.88rem;color:#a9bcba}
+    footer ul{list-style:none;padding:0;margin:0}
+    footer li{margin-bottom:.45rem}
+    footer a{color:#c7d5d3}
+    footer a:hover{color:var(--accent)}
+    .copy{border-top:1px solid #33443f;margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8ea3a0;text-align:center}
+    .toast{
+      position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+      background:#20302f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+      font-size:.85rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:99;
+    }
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+    .top-btn{
+      position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+      background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+      box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s ease;z-index:60;
+    }
+    .top-btn.show{opacity:1;pointer-events:auto}
+    .top-btn:hover{background:var(--accent);color:#241d12}
+    @media (max-width:1024px){
+      .hero .wrap{grid-template-columns:1fr;gap:2rem}
+      .g3{grid-template-columns:repeat(2,1fr)}
+      .foot-grid{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width:768px){
+      body{font-size:15px}
+      .nav-toggle{display:inline-block}
+      nav{position:relative}
+      nav ul{
+        display:none;flex-direction:column;position:absolute;right:0;top:calc(100% + .6rem);
+        background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;
+        box-shadow:var(--shadow);min-width:180px;gap:.6rem;
+      }
+      nav ul.open{display:flex}
+      .hero{padding:3rem 0 2.4rem}
+      .hero h1{font-size:1.6rem}
+      .g3,.g2,.story,.foot-grid{grid-template-columns:1fr}
+      .stat-row{grid-template-columns:repeat(2,1fr)}
+      section{padding:2.4rem 0}
+      .btn.ghost{margin-left:0;margin-top:.6rem}
+    }
+    @media (max-width:480px){
+      .hero h1{font-size:1.38rem}
+      .stat-row{grid-template-columns:1fr}
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo">屄xxxxxx<span>·</span>官方站</div>
+    <nav aria-label="主导航">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+      <ul id="navList">
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#series">产品系列</a></li>
+        <li><a href="#lifestyle">生活方式</a></li>
+        <li><a href="#stories">用户故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <h1 id="heroTitle">屄xxxxxx：以细节见真的生活方式品牌</h1>
+        <p>屄xxxxxx坚持从日常出发，用克制而讲究的设计语言，把材料、手感与耐用度放在同等重要的位置。我们希望每一件产品，都能在你熟悉的生活场景中，安静地发挥作用。</p>
+        <div>
+          <a class="btn" href="#series">浏览产品系列</a>
+          <a class="btn ghost" href="#about">了解品牌理念</a>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="屄xxxxxx品牌工作室内的产品陈列与自然光线" loading="lazy">
+        <figcaption>屄xxxxxx 品牌工作室 · 产品与光线</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>品牌理念：把复杂留给自己</h2>
+        <p>屄xxxxxx相信，好的生活用品不需要喧哗。我们把复杂工序留在生产端，把简单、可靠和舒服留给你。品牌自2018年起步，围绕材料选择、结构设计与长期使用体验，逐步形成自己的产品体系。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">材料</span>
+          <h3>选材克制，耐用优先</h3>
+          <p>屄xxxxxx在材料环节坚持可追溯与可复检，关注触感、强度与长期稳定性，避免为短期效果牺牲使用寿命。</p>
+        </article>
+        <article class="card">
+          <span class="tag">设计</span>
+          <h3>结构清晰，减少多余</h3>
+          <p>从尺寸比例到衔接方式，屄xxxxxx的设计团队反复打磨结构，让产品在视觉与使用上都保持从容。</p>
+        </article>
+        <article class="card">
+          <span class="tag">体验</span>
+          <h3>长期使用才是答案</h3>
+          <p>我们更关心产品在一年、三年之后的状态，因此把维护方式与替换方案一并纳入设计之中。</p>
+        </article>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><strong>2018</strong><span>品牌起步</span></div>
+        <div class="stat"><strong>36</strong><span>在售产品</span></div>
+        <div class="stat"><strong>12</strong><span>城市体验点</span></div>
+        <div class="stat"><strong>4.8</strong><span>用户综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="series">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>产品系列：按生活场景组织</h2>
+        <p>屄xxxxxx把产品按使用场景分为日常、出行与专注三个方向。你可以通过下方筛选，快速查看你关心的类别。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="产品系列筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="daily">日常</button>
+        <button class="filter-btn" data-filter="travel">出行</button>
+        <button class="filter-btn" data-filter="focus">专注</button>
+      </div>
+      <div class="grid g3" id="seriesGrid">
+        <article class="card series-card" data-cat="daily">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=600&q=70" alt="屄xxxxxx日常系列桌面用品组合" loading="lazy">
+          <span class="tag">日常</span>
+          <h3>桌面整理套装</h3>
+          <p>以轻量结构与柔和配色，让桌面保持清爽。屄xxxxxx在边缘处理与底部防滑上做了细节优化，久用不累。</p>
+        </article>
+        <article class="card series-card" data-cat="travel">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=70" alt="屄xxxxxx出行系列便携收纳包" loading="lazy">
+          <span class="tag">出行</span>
+          <h3>轻量通勤收纳</h3>
+          <p>分层明确、开合顺手，屄xxxxxx通勤收纳兼顾容量与顺手程度，适合日常往返与短途出行。</p>
+        </article>
+        <article class="card series-card" data-cat="focus">
+          <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=600&q=70" alt="屄xxxxxx专注系列阅读与书写工具" loading="lazy">
+          <span class="tag">专注</span>
+          <h3>专注阅读配件</h3>
+          <p>为长时间阅读与书写设计，屄xxxxxx在角度、重量与触感之间寻找平衡，帮助你把注意力放回眼前。</p>
+        </article>
+        <article class="card series-card" data-cat="daily">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=600&q=70" alt="屄xxxxxx日常系列家居布艺产品" loading="lazy">
+          <span class="tag">日常</span>
+          <h3>柔感家居布艺</h3>
+          <p>亲肤、易打理是屄xxxxxx布艺产品的基本要求，色彩以低饱和为主，便于与不同家居环境相处。</p>
+        </article>
+        <article class="card series-card" data-cat="travel">
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=600&q=70" alt="屄xxxxxx出行系列旅行随身配件" loading="lazy">
+          <span class="tag">出行</span>
+          <h3>旅行随身配件</h3>
+          <p>屄xxxxxx在出行配件上强调一物多用，减少携带负担，同时保证关键环节的可靠程度。</p>
+        </article>
+        <article class="card series-card" data-cat="focus">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=70" alt="屄xxxxxx专注系列工作室照明产品" loading="lazy">
+          <span class="tag">专注</span>
+          <h3>柔和照明组合</h3>
+          <p>光线的舒适度直接影响专注状态。屄xxxxxx照明产品在色温与遮光上做平衡，减少不必要的干扰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="lifestyle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>生活方式：屄xxxxxx与日常秩序</h2>
+        <p>我们与设计师、编辑和长期使用者保持交流，记录屄xxxxxx产品进入真实生活的样子。这些内容不追求热闹，只希望提供可参考的经验。</p>
+      </div>
+      <div class="story">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="屄xxxxxx合作工作室中的阅读与工作场景" loading="lazy">
+        <div>
+          <h2>让工作台回到顺手的状态</h2>
+          <p>很多使用者反馈，桌面混乱并非因为东西太多，而是缺少清晰的归位逻辑。屄xxxxxx的整理思路是先确定高频物品的位置，再处理低频物品的收纳。</p>
+          <p>在我们的观察中，一个稳定的工作台通常具备三个特征：视线范围内物品数量有限、常用工具触手可及、线材与零碎物品各有归属。屄xxxxxx的日常系列正是围绕这三点展开。</p>
+          <p>如果你也在调整自己的工作台，不妨先从清理一件长期不用的物品开始。屄xxxxxx相信，秩序是可以被逐步建立的。</p>
+          <div class="actions">
+            <button class="act" data-like aria-pressed="false">👍 赞 <span class="like-num">128</span></button>
+            <button class="act" data-fav aria-pressed="false">☆ 收藏</button>
+            <button class="act" data-copy>🔗 复制链接</button>
+            <button class="act" data-share>📤 分享</button>
+          </div>
+        </div>
+      </div>
+      <ul class="timeline" style="margin-top:2.2rem">
+        <li><strong>2026 年 12 月 · 冬季使用观察</strong><span>屄xxxxxx记录冬季室内干燥环境下的材料状态，并更新维护建议。</span></li>
+        <li><strong>2026 年 9 月 · 城市体验点扩充</strong><span>新增三个城市体验点，方便用户近距离了解屄xxxxxx产品的实际手感。</span></li>
+        <li><strong>2026 年 6 月 · 材料复检计划</strong><span>完成年度材料复检，屄xxxxxx对部分批次的结构细节进行优化。</span></li>
+        <li><strong>2026 年 3 月 · 用户回访</strong><span>回访使用超过两年的用户，收集关于耐用度与维护方式的真实反馈。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>用户故事：屄xxxxxx在真实场景中</h2>
+        <p>以下内容来自屄xxxxxx对长期使用者的记录与整理，呈现不同生活节奏下的使用方式。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>编辑·林女士</h3>
+          <p>“我每天需要处理大量文字，屄xxxxxx的阅读配件让我的桌面少了很多来回调整。它不抢注意力，但一直在那里。”林女士使用屄xxxxxx专注系列已有两年。</p>
+        </article>
+        <article class="card">
+          <h3>设计师·周先生</h3>
+          <p>“我更在意东西用久了会不会变形。屄xxxxxx的收纳结构经得住日常折腾，这对我来说比外观更重要。”周先生把屄xxxxxx出行系列带到了每一次外出工作。</p>
+        </article>
+        <article class="card">
+          <h3>教师·赵老师</h3>
+          <p>“教室里东西多，我需要能快速归位的物品。屄xxxxxx的日常系列正好符合这个需求，颜色也让人放松。”赵老师在办公室与家中各配置了一套。</p>
+        </article>
+        <article class="card">
+          <h3>自由职业者·陈先生</h3>
+          <p>“频繁搬动工作地点，让我对重量很敏感。屄xxxxxx的出行配件在容量和负担之间取得了平衡，我会继续用下去。”</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>关于屄xxxxxx产品与服务的常见问题，点击问题即可展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">屄xxxxxx产品如何选择适合自己的系列？<span class="ind">+</span></button>
+        <div class="faq-a"><div>可以先从使用场景出发：日常系列面向居家与办公，出行系列适合通勤与短途移动，专注系列则围绕阅读、书写与照明。若仍不确定，可通过页面底部联系方式咨询。</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">屄xxxxxx产品的日常维护复杂吗？<span class="ind">+</span></button>
+        <div class="faq-a"><div>大部分产品只需常规清洁与避免长时间暴晒。屄xxxxxx会在产品说明中标注具体维护方式，按说明操作即可保持较好的使用状态。</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">购买的屄xxxxxx产品有售后支持吗？<span class="ind">+</span></button>
+        <div class="faq-a"><div>有。屄xxxxxx提供基础售后支持，涵盖非人为损坏的结构问题。具体范围与流程可联系官方渠道获取说明。</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">屄xxxxxx是否提供线下体验？<span class="ind">+</span></button>
+        <div class="faq-a"><div>部分城市设有体验点，可近距离了解产品手感与细节。体验点信息会随城市扩充而更新，建议出行前先确认开放时间。</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>与屄xxxxxx保持联系</h2>
+        <p>如果你对产品选择、维护方式或合作事宜有疑问，欢迎通过以下方式联系我们。屄xxxxxx会在工作日内回复。</p>
+        <div class="actions" style="justify-content:center">
+          <button class="act" data-copy>🔗 复制官网链接</button>
+          <button class="act" data-share>📤 分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>屄xxxxxx</h4>
+        <p>屄xxxxxx是专注日常生活的品牌官方站，围绕材料、结构与长期使用体验组织产品与内容。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#series">产品系列</a></li>
+          <li><a href="#lifestyle">生活方式</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>邮箱：hello@example.com</li>
+          <li>工作时间：周一至周五 9:00–18:00</li>
+          <li>页面更新：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 屄xxxxxx 版权所有 · 本页内容为品牌官方信息展示</div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 提示
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 产品筛选
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('.series-card');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = f === 'all' || card.getAttribute('data-cat') === f;
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    var num = btn.querySelector('.like-num');
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      num.textContent = parseInt(num.textContent,10) + (on ? 1 : -1);
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  // 分享
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({ title: document.title, url: window.location.href }).catch(function(){});
+      }else{
+        showToast('可复制链接后分享给朋友');
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+</script>
+</body>
+</html>
