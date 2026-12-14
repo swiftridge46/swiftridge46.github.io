@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>悟空影晥_沉浸式影像工作室_城市创意短片拍摄</title>
+<meta name="description" content="悟空影晥是专注城市影像与品牌短片的创作工作室，提供纪录片、广告片、活动影像与后期制作服务，用真诚叙事记录每一段值得留存的时光。">
+<meta name="keywords" content="悟空影晥,影像工作室,城市短片,品牌视频,纪录片拍摄,后期制作">
+<meta name="author" content="悟空影晥">
+<link rel="canonical" href="https://www.wukongyingwan.example/">
+<meta property="og:title" content="悟空影晥_沉浸式影像工作室_城市创意短片拍摄">
+<meta property="og:description" content="悟空影晥是专注城市影像与品牌短片的创作工作室，用真诚叙事记录每一段值得留存的时光。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --ink:#1d2438;
+    --ink-soft:#4a5570;
+    --line:#e2e6f0;
+    --paper:#f6f7fb;
+    --card:#ffffff;
+    --brand:#2f5bea;
+    --brand-deep:#1b3aa8;
+    --brand-soft:#e8edff;
+    --accent:#e06a3c;
+    --accent-soft:#fdeee7;
+    --teal:#0f8f86;
+    --shadow:0 10px 30px rgba(29,36,56,.08);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1140px,92vw);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99;}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,247,251,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-size:1.28rem;font-weight:800;letter-spacing:.04em;
+    color:var(--brand-deep);white-space:nowrap;
+  }
+  .logo span{color:var(--accent);}
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;}
+  nav.main a{
+    display:block;padding:.5rem .78rem;border-radius:999px;
+    font-size:.95rem;color:var(--ink-soft);font-weight:500;
+  }
+  nav.main a:hover,nav.main a:focus-visible{
+    background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;outline:none;
+  }
+  .nav-tools{display:flex;align-items:center;gap:.5rem;}
+  .btn{
+    font-family:inherit;font-size:.9rem;font-weight:600;
+    border:1px solid transparent;border-radius:999px;
+    padding:.5rem 1.05rem;cursor:pointer;transition:.2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;}
+  .btn-primary:hover{background:var(--brand-deep);}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);}
+  .nav-toggle{
+    display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+    width:42px;height:38px;cursor:pointer;font-size:1.1rem;color:var(--ink);
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(120deg,#16224a 0%,#1b3aa8 55%,#2f5bea 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 78% 22%,rgba(224,106,60,.35),transparent 45%),
+               radial-gradient(circle at 12% 88%,rgba(15,143,134,.4),transparent 50%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:2;
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+    align-items:center;padding:4.5rem 0 4rem;
+  }
+  .kicker{
+    display:inline-block;font-size:.8rem;letter-spacing:.18em;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:.3rem .9rem;border-radius:999px;margin-bottom:1.1rem;
+  }
+  .hero h1{font-size:clamp(1.85rem,3.6vw,2.9rem);font-weight:800;letter-spacing:.01em;}
+  .hero h1 em{font-style:normal;color:#ffd7b8;}
+  .hero p.lead{font-size:1.03rem;color:rgba(255,255,255,.86);max-width:34em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+  .hero-actions .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.42);}
+  .hero-actions .btn-ghost:hover{background:rgba(255,255,255,.2);}
+  .hero-actions .btn-primary{background:var(--accent);}
+  .hero-actions .btn-primary:hover{background:#c9562c;}
+  .hero-art{
+    border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(9,16,42,.45);
+    border:1px solid rgba(255,255,255,.2);
+  }
+  .hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-stats{
+    display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;
+    border-top:1px solid rgba(255,255,255,.2);padding-top:1.4rem;
+  }
+  .hero-stats strong{display:block;font-size:1.4rem;color:#ffd7b8;}
+  .hero-stats span{font-size:.85rem;color:rgba(255,255,255,.75);}
+
+  /* ---------- sections ---------- */
+  section{padding:4rem 0;}
+  .sec-head{max-width:46rem;margin-bottom:2rem;}
+  .sec-head h2{
+    font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--ink);
+    display:flex;align-items:center;gap:.6rem;
+  }
+  .sec-head h2::before{
+    content:"";width:6px;height:1.2em;border-radius:3px;
+    background:linear-gradient(var(--brand),var(--teal));
+  }
+  .sec-head p{color:var(--ink-soft);font-size:.98rem;margin:0;}
+  .alt{background:#fff;}
+
+  /* cards grid */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(29,36,56,.14);border-color:#c9d3f2;}
+  .card-img{position:relative;overflow:hidden;}
+  .card-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+  .card:hover .card-img img{transform:scale(1.04);}
+  .tag{
+    position:absolute;left:.8rem;top:.8rem;
+    background:rgba(27,58,168,.9);color:#fff;font-size:.74rem;
+    padding:.2rem .65rem;border-radius:999px;letter-spacing:.05em;
+  }
+  .card-body{padding:1.2rem 1.25rem 1.4rem;display:flex;flex-direction:column;flex:1;}
+  .card-body h3{font-size:1.08rem;margin-bottom:.4rem;}
+  .card-body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1rem;}
+  .card-meta{display:flex;gap:.8rem;font-size:.8rem;color:#8590aa;margin-bottom:.9rem;}
+  .card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;}
+  .btn-like,.btn-fav{
+    font-family:inherit;font-size:.82rem;border-radius:999px;cursor:pointer;
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.34rem .8rem;display:inline-flex;align-items:center;gap:.34rem;transition:.18s;
+  }
+  .btn-like:hover,.btn-fav:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft);}
+  .btn-like.on{background:var(--accent-soft);border-color:var(--accent);color:#b4461d;font-weight:700;}
+  .btn-fav.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700;}
+  .btn-like:focus-visible,.btn-fav:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;}
+  .chip{
+    font-family:inherit;font-size:.88rem;cursor:pointer;
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.42rem 1rem;border-radius:999px;transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+  .chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+  .search-row{display:flex;gap:.6rem;margin-bottom:1rem;flex-wrap:wrap;}
+  .search-row input{
+    flex:1 1 240px;font-family:inherit;font-size:.95rem;padding:.6rem 1rem;
+    border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);
+  }
+  .search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,91,234,.15);}
+  .empty-tip{display:none;color:var(--ink-soft);font-size:.92rem;padding:.8rem 0;}
+  .empty-tip.show{display:block;}
+
+  /* about block */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+  .about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);}
+  .about-facts{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+  .about-facts li{
+    background:var(--brand-soft);border-radius:10px;padding:.7rem 1rem;
+    font-size:.92rem;color:var(--brand-deep);border-left:4px solid var(--brand);
+  }
+
+  /* process timeline */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.1rem;position:relative;transition:.2s;
+  }
+  .step:hover{border-color:#c9d3f2;box-shadow:var(--shadow);}
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    font-size:1.5rem;font-weight:800;color:var(--brand-soft);
+    display:block;margin-bottom:.3rem;letter-spacing:.02em;
+  }
+  .step h3{font-size:1rem;margin-bottom:.35rem;}
+  .step p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+
+  /* news list */
+  .news-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.3rem;display:flex;gap:1.2rem;align-items:flex-start;
+    transition:.2s;
+  }
+  .news-item:hover{border-color:#c9d3f2;box-shadow:var(--shadow);}
+  .news-date{
+    flex:0 0 auto;text-align:center;background:var(--accent-soft);color:#b4461d;
+    border-radius:12px;padding:.5rem .75rem;font-weight:700;line-height:1.2;
+  }
+  .news-date small{display:block;font-size:.72rem;font-weight:500;color:#c4693f;}
+  .news-item h3{font-size:1rem;margin-bottom:.25rem;}
+  .news-item p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+  /* faq */
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    margin-bottom:.8rem;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;font-family:inherit;font-size:1rem;font-weight:600;
+    background:none;border:0;padding:1rem 1.2rem;cursor:pointer;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:#f7f9ff;}
+  .faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+  .faq-q .ic{color:var(--brand);font-size:1.1rem;transition:transform .25s;flex:0 0 auto;}
+  .faq-item.open .faq-q .ic{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-a p{margin:0;padding:0 1.2rem 1.1rem;font-size:.93rem;color:var(--ink-soft);}
+
+  /* quote / cta */
+  .quote-band{
+    background:linear-gradient(115deg,#16224a,#1b3aa8);
+    color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+  }
+  .quote-band h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.8rem);}
+  .quote-band p{color:rgba(255,255,255,.82);max-width:40rem;margin:0 auto 1.4rem;}
+  .cta-row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;}
+  .cta-row .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4);}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+    background:#1d2438;color:#fff;font-size:.9rem;padding:.7rem 1.3rem;border-radius:999px;
+    box-shadow:0 12px 30px rgba(0,0,0,.25);z-index:100;transition:transform .3s;white-space:nowrap;
+  }
+  .toast.show{transform:translate(-50%,0);}
+
+  /* footer */
+  footer.site{background:#121a30;color:rgba(255,255,255,.72);padding:3rem 0 1.6rem;font-size:.9rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+  footer.site a{color:rgba(255,255,255,.72);}
+  footer.site a:hover{color:#fff;}
+  .foot-logo{font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:.6rem;}
+  .foot-logo span{color:#ffb48b;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.8rem;color:rgba(255,255,255,.5);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+  /* back top */
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+    width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+    opacity:0;pointer-events:none;transition:.25s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-deep);}
+  #toTop:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3.4rem 0;}
+    .hero-art{max-width:560px;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block;margin-left:auto;}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+      box-shadow:0 14px 26px rgba(29,36,56,.1);
+    }
+    nav.main.open{max-height:420px;}
+    nav.main ul{flex-direction:column;gap:0;padding:.6rem 1.2rem 1rem;}
+    nav.main a{padding:.7rem .6rem;border-radius:8px;}
+    .nav-tools .btn-ghost{display:none;}
+    .grid-3,.grid-2,.about-grid,.steps{grid-template-columns:1fr;}
+    section{padding:2.8rem 0;}
+    .news-item{flex-direction:column;gap:.7rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-stats{gap:1.1rem;}
+    .hero-stats strong{font-size:1.2rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="悟空影晥首页">悟空<span>影晥</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">影像作品</a></li>
+        <li><a href="#about">关于团队</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#news">影像观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作联络</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn btn-ghost" href="#contact">预约沟通</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">悟空影晥 · 城市影像创作</span>
+        <h1 id="heroTitle">用一部短片，记住<em>一座城的呼吸</em></h1>
+        <p class="lead">悟空影晥是一支扎根城市的影像创作团队，从街巷晨光到深夜灯火，我们把真实的生活拍成可以被反复观看的故事。品牌短片、纪实影像、活动记录与后期制作，都在同一间工作室里完成。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">看看我们的作品</a>
+          <a class="btn btn-ghost" href="#about">认识悟空影晥</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>260+</strong><span>完成影像项目</span></div>
+          <div><strong>9 年</strong><span>持续创作经验</span></div>
+          <div><strong>4K / 6K</strong><span>全流程制作标准</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=70" alt="悟空影晥团队在片场调试摄影机，准备拍摄城市影像短片" width="1000" height="750" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="worksTitle">影像作品与创作方向</h2>
+        <p>悟空影晥的作品围绕城市、人物与品牌展开。每一支片子都从一次真实的走访开始，先理解，再拍摄。以下为部分在制与已完成的影像方向，点击标签可筛选。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="workSearch" placeholder="搜索作品关键词，例如：纪实、品牌、活动" aria-label="搜索影像作品">
+        <button class="btn btn-ghost" id="resetFilter" type="button">重置筛选</button>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="作品标签筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="纪实" type="button">城市纪实</button>
+        <button class="chip" data-cat="品牌" type="button">品牌短片</button>
+        <button class="chip" data-cat="活动" type="button">活动影像</button>
+        <button class="chip" data-cat="后期" type="button">后期制作</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的影像方向，换个关键词试试。</p>
+
+      <div class="grid-3" id="workGrid">
+        <article class="card" data-cat="纪实" data-keywords="城市纪实 街巷 清晨 人物访谈">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="悟空影晥城市纪实短片中的清晨街巷与行人" width="800" height="500" loading="lazy">
+            <span class="tag">城市纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>《晨光六点半》城市微纪录</h3>
+            <div class="card-meta"><span>纪实</span><span>18 分钟</span><span>2026 春季</span></div>
+            <p>跟拍三位清晨工作者，用固定机位与自然光讲述城市醒来之前的那段时间。悟空影晥在这支片子里坚持少干预、多等待的拍摄原则。</p>
+            <div class="card-foot">
+              <button class="btn-like" type="button" data-count="128" aria-pressed="false">♡ <span>128</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="品牌" data-keywords="品牌短片 手作 工坊 叙事广告">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="悟空影晥品牌短片拍摄现场，摄影师手持设备记录手作工坊" width="800" height="500" loading="lazy">
+            <span class="tag">品牌短片</span>
+          </div>
+          <div class="card-body">
+            <h3>《手上的时间》品牌叙事片</h3>
+            <div class="card-meta"><span>品牌</span><span>3 分钟</span><span>2026 夏季</span></div>
+            <p>为一家本地手作工坊拍摄的品牌短片，镜头跟随匠人从选材到成品的全过程，把耐心与手感转化为可感知的画面节奏。</p>
+            <div class="card-foot">
+              <button class="btn-like" type="button" data-count="96" aria-pressed="false">♡ <span>96</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="活动" data-keywords="活动影像 现场 多机位 记录">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="悟空影晥活动影像多机位拍摄现场，观众与舞台灯光" width="800" height="500" loading="lazy">
+            <span class="tag">活动影像</span>
+          </div>
+          <div class="card-body">
+            <h3>城市文化周现场记录</h3>
+            <div class="card-meta"><span>活动</span><span>多机位</span><span>2026 秋季</span></div>
+            <p>三天活动的完整影像档案，悟空影晥用多机位同步覆盖主舞台与街区互动，剪辑成一支节奏明快的回顾片与数条竖屏短片。</p>
+            <div class="card-foot">
+              <button class="btn-like" type="button" data-count="77" aria-pressed="false">♡ <span>77</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="后期" data-keywords="后期制作 调色 声音设计 剪辑">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="悟空影晥后期制作工作台，屏幕上正在进行影像调色" width="800" height="500" loading="lazy">
+            <span class="tag">后期制作</span>
+          </div>
+          <div class="card-body">
+            <h3>调色与声音的二次创作</h3>
+            <div class="card-meta"><span>后期</span><span>全流程</span><span>2026 常设</span></div>
+            <p>悟空影晥的后期环节独立成组，负责素材整理、粗剪、精剪、调色与声音设计，让画面与声音在同一套审美标准下完成。</p>
+            <div class="card-foot">
+              <button class="btn-like" type="button" data-count="64" aria-pressed="false">♡ <span>64</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪实" data-keywords="城市纪实 夜班 交通 人物">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="悟空影晥城市纪实短片拍摄的夜间街道与灯光" width="800" height="500" loading="lazy">
+            <span class="tag">城市纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>《夜里十一点以后》</h3>
+            <div class="card-meta"><span>纪实</span><span>22 分钟</span><span>2026 冬季</span></div>
+            <p>记录夜间仍在工作的人：便利店员、修车师傅、末班车司机。悟空影晥用低照度镜头保留夜色原本的质感，不做过度提亮。</p>
+            <div class="card-foot">
+              <button class="btn-like" type="button" data-count="142" aria-pressed="false">♡ <span>142</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="品牌" data-keywords="品牌短片 空间 建筑 理念">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="悟空影晥品牌短片拍摄的现代空间与自然光线" width="800" height="500" loading="lazy">
+            <span class="tag">品牌短片</span>
+          </div>
+          <div class="card-body">
+            <h3>《空间会说话》空间品牌片</h3>
+            <div class="card-meta"><span>品牌</span><span>2 分钟</span><span>2026 秋季</span></div>
+            <p>用缓慢的移动镜头带观众穿过一处公共空间，悟空影晥把光影变化与人的动线作为叙事主线，让空间自己介绍自己。</p>
+            <div class="card-foot">
+              <button class="btn-like" type="button" data-count="88" aria-pressed="false">♡ <span>88</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="aboutTitle">关于悟空影晥</h2>
+        <p>“悟空”取自敏锐与变化，“影晥”指的是影像与光。悟空影晥相信好影像不靠堆砌设备，而靠对人和空间的耐心观察。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>一间把前期与后期放在一起的工作室</h3>
+          <p>悟空影晥成立于城市的一间旧仓库改造空间里，团队规模不大，导演、摄影、剪辑与调色常在同一张桌上讨论方案。这样的工作方式让创意不必在环节之间被反复转述，也让客户能随时看到片子正在如何生长。</p>
+          <p>我们接的活不算多，但每一支都愿意花时间做前期走访。悟空影晥的习惯是先和拍摄对象聊上半天，再决定机位与光线。对城市影像来说，理解拍摄对象的日常节奏，比多带一台机器更重要。</p>
+          <ul class="about-facts">
+            <li>拍摄方向：城市纪实、品牌叙事、活动影像、人物访谈</li>
+            <li>制作标准：4K 起拍，全流程色彩管理与声音设计</li>
+            <li>协作方式：前期共创、拍摄跟组、后期双向确认</li>
+            <li>服务范围：本地拍摄为主，支持周边城市短途项目</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="悟空影晥团队围坐讨论影像方案，桌面铺满分镜手稿" width="900" height="620" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="processTitle">悟空影晥的四步制作流程</h2>
+        <p>清晰的流程能让创作更从容。从第一次沟通到最终交付，悟空影晥把每个环节都拆成可确认的小节点，减少返工与误解。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>前期走访</h3>
+          <p>了解拍摄对象与使用场景，梳理核心表达，形成一份可执行的创意提要。</p>
+        </div>
+        <div class="step">
+          <h3>脚本与分镜</h3>
+          <p>把创意落成文字脚本与分镜表，明确镜头语言、场地与人员安排。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄执行</h3>
+          <p>按分镜推进并保留即兴空间，现场同步备份素材，确保拍摄日高效可控。</p>
+        </div>
+        <div class="step">
+          <h3>后期交付</h3>
+          <p>粗剪确认、精剪打磨、调色与声音设计，交付多版本成片与适配平台的分发素材。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="newsTitle">影像观察与团队动态</h2>
+        <p>悟空影晥不定期记录创作手记与行业观察，把拍摄现场的经验整理成可被参考的文字。</p>
+      </div>
+      <div class="grid-2">
+        <div class="news-item">
+          <div class="news-date">12<br><small>03月</small></div>
+          <div>
+            <h3>悟空影晥冬季纪实单元启动</h3>
+            <p>本季聚焦夜间工作者，计划完成三支微纪录短片，拍摄将延续低照度自然光的处理方式。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-date">11<br><small>18月</small></div>
+          <div>
+            <h3>品牌短片《手上的时间》完成调色</h3>
+            <p>悟空影晥后期组采用柔和的低饱和方案，突出手作材质的纹理与温度，成片已进入声音终混。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-date">10<br><small>27月</small></div>
+          <div>
+            <h3>创作手记：为什么我们很少用轨道</h3>
+            <p>在城市纪实里，悟空影晥更倾向手持与固定机位交替，减少对现场的干扰，让被拍摄者保持原本节奏。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-date">09<br><small>15月</small></div>
+          <div>
+            <h3>活动影像的多机位协作经验</h3>
+            <p>一次三机位同步拍摄的复盘：机位分工、时间码统一与素材命名规范，是保证后期效率的关键。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">关于悟空影晥的常见问答</h2>
+        <p>合作前常被问到的问题，集中整理在这里，便于快速了解悟空影晥的工作方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一支品牌短片通常需要多长制作周期？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>从前期沟通到交付成片，常规品牌短片约需三到五周。若涉及多场地拍摄或复杂后期，悟空影晥会在方案阶段给出明确的时间表与关键节点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">悟空影晥是否接受小型纪实项目？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>接受。团队保留一定比例的纪实与公益影像档期，规模不大的项目同样会认真完成前期走访与后期打磨。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄现场需要客户全程跟组吗？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>不强制，但建议关键节点到场。悟空影晥会在拍摄前同步分镜与调度安排，现场按节点反馈进度，减少沟通成本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">交付包含哪些内容？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>包含主成片、适配不同平台的比例版本，以及必要的封面图与字幕文件。若有特殊格式需求，可在方案阶段一并说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">外地项目如何协作？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>悟空影晥支持周边城市短途拍摄，前期沟通以线上会议为主，现场提前一天勘景布置，保证正式拍摄日节奏稳定。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="quote-band">
+        <h2 id="contactTitle">把你想留下的故事，交给悟空影晥</h2>
+        <p>如果你正在筹备一支城市短片、一次品牌表达或一场活动记录，欢迎先聊聊。我们会在沟通后给出清晰的方案与档期建议，不急于报价，先把事情想明白。</p>
+        <div class="cta-row">
+          <button class="btn btn-primary" id="copyMail" type="button">复制合作邮箱</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+          <a class="btn btn-ghost" href="#works">再看看作品</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">悟空<span>影晥</span></div>
+        <p>悟空影晥，一间专注城市影像与品牌叙事的工作室。用耐心与光线，记录值得留存的日常。</p>
+      </div>
+      <div>
+        <h3>影像方向</h3>
+        <ul>
+          <li><a href="#works">城市纪实短片</a></li>
+          <li><a href="#works">品牌叙事形象片</a></li>
+          <li><a href="#works">活动影像记录</a></li>
+          <li><a href="#works">后期制作服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#about">团队介绍</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#news">影像观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联络方式</h3>
+        <ul>
+          <li>合作邮箱：hello@wukongyingwan.example</li>
+          <li>工作时间：周一至周五 10:00–18:30</li>
+          <li>工作室地址：城市影像创意园 B 区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 悟空影晥 · 保留所有权利</span>
+      <span>关键词：悟空影晥 城市影像 品牌短片</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- mobile nav ---- */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    });
+  });
+  document.addEventListener('click', function(e){
+    if(!nav.contains(e.target) && e.target !== toggle && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* ---- toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- works filter + search ---- */
+  var workGrid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(workGrid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('.card-body p').textContent;
+      var matchCat = (currentCat === 'all') || (cat === currentCat);
+      var matchQ = !q || kw.toLowerCase().indexOf(q) > -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('resetFilter').addEventListener('click', function(){
+    searchInput.value = '';
+    currentCat = 'all';
+    chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-cat') === 'all'); });
+    applyFilter();
+    showToast('筛选已重置');
+  });
+
+  /* ---- like / favorite ---- */
+  workGrid.querySelectorAll('.btn-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var num = on ? base + 1 : base;
+      btn.querySelector('span').textContent = num;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.firstChild.nodeValue = on ? '♥ ' : '♡ ';
+      showToast(on ? '已点赞这支影像' : '已取消点赞');
+    });
+  });
+  workGrid.querySelectorAll('.btn-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏，稍后可再来看' : '已取消收藏');
+    });
+  });
+
+  /* ---- FAQ ---- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('#faqList .faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+
+  /* ---- copy / share ---- */
+  var mail = 'hello@wukongyingwan.example';
+  document.getElementById('copyMail').addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(function(){
+        showToast('合作邮箱已复制：' + mail);
+      }).catch(function(){
+        showToast('邮箱：' + mail);
+      });
+    } else {
+      showToast('邮箱：' + mail);
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '悟空影晥 · 城市影像创作', text: '悟空影晥，用一部短片记住一座城的呼吸。', url: location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      showToast('可复制浏览器地址分享：' + location.href);
+    }
+  });
+
+  /* ---- back to top ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "悟空影晥",
+      "alternateName": "Wukong Yingwan Studio",
+      "url": "https://www.wukongyingwan.example/",
+      "description": "悟空影晥是一支专注城市影像、品牌短片与纪实创作的影像工作室，提供前期策划、拍摄执行与后期制作服务。",
+      "foundingDate": "2017",
+      "areaServed": "中国",
+      "knowsAbout": ["城市纪实", "品牌短片", "活动影像", "后期制作"],
+      "email": "hello@wukongyingwan.example"
+    },
+    {
+      "@type": "WebSite",
+      "name": "悟空影晥",
+      "url": "https://www.wukongyingwan.example/",
+      "inLanguage": "zh-CN",
+      "description": "悟空影晥官方网站，展示城市影像、品牌短片与活动影像作品及创作观察。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
